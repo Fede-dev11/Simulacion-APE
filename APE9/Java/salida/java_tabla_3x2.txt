@@ -1,0 +1,5 @@
+Java - 3x²
+N	Aceptados	Rechazados	Eficiencia (%)	Teórica (%)
+1000	321	679	32.10	33.33
+5000	1673	3327	33.46	33.33
+10000	3385	6615	33.85	33.33
