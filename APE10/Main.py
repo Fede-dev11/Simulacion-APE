@@ -7,9 +7,8 @@ from Views.graphics_view import GraphicsView
 import numpy as np
 from scipy import stats
 
-# Usa los mismos valores que en tu simulación para que sea reproducible
 N = 10000
-SEMILLA = 42   # <-- cámbiala por la semilla que ya usas en tu proyecto
+SEMILLA = 42   
 
 
 def aceptacion_rechazo(pdf, a, b, fmax, n, rng):
