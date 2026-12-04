@@ -81,18 +81,13 @@ También se necesita Python 3.10 o posterior. El código usa anotaciones de tipo
 
 ### 1. Instalar Python y herramientas de entorno virtual
 
-En Ubuntu o Debian:
+En Ubuntu:
 
 ```bash
 sudo apt update
 sudo apt install python3 python3-venv python3-pip
 ```
 
-En Fedora:
-
-```bash
-sudo dnf install python3 python3-pip
-```
 
 ### 2. Abrir la carpeta del proyecto
 
