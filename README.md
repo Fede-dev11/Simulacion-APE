@@ -19,7 +19,10 @@ mucha información en main.
 | `feature/APE-SIM-15` | Desarrollo correspondiente a APE-SIM-15. | [Ver rama](https://github.com/Fede-dev11/Simulacion-APE/tree/feature/APE-SIM-15) |
 | `feature/APE-SIM-16` | Desarrollo correspondiente a APE-SIM-16. | [Ver rama](https://github.com/Fede-dev11/Simulacion-APE/tree/feature/APE-SIM-16) |
 | `feature/APE-SIM-17` | Desarrollo correspondiente a APE-SIM-17. | [Ver rama](https://github.com/Fede-dev11/Simulacion-APE/tree/feature/APE-SIM-17) |
-| `feature/APE-SIM-28` | Desarrollo correspondiente a APE-SIM-28. | [Ver rama](https://github.com/Fede-dev11/Simulacion-APE/tree/feature/APE-SIM-28) |
+| `feature/APE-SIM-2-8` | Desarrollo correspondiente a APE-SIM-2-8. | [Ver rama](https://github.com/Fede-dev11/Simulacion-APE/tree/feature/APE-SIM-28) |
+| `feature/APE-SIM-2-9` | Desarrollo correspondiente a APE-SIM-2-9. | [Ver rama](https://github.com/Fede-dev11/Simulacion-APE/tree/feature/APE-SIM-29) |
+| `feature/APE-SIM-2-10` | Desarrollo correspondiente a APE-SIM-2-10. | [Ver rama](https://github.com/Fede-dev11/Simulacion-APE/tree/feature/APE-SIM-28) |
+
 
 | `main` | Rama principal del proyecto. | [Ver rama principal](https://github.com/Fede-dev11/Simulacion-APE/tree/main) |
 
